@@ -27,7 +27,7 @@
 ### From Source
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/Wynee/sprite-cutter.git
+    git clone https://github.com/justwynee/sprite-cutter.git
     ```
 2.  Install dependencies:
     ```bash
@@ -60,4 +60,4 @@ Distributed under the MIT License. See `LICENSE` for more information.
 ---
 
 **Created by Wynee**  
-[GitHub Repository](https://github.com/Wynee/sprite-cutter)
+[GitHub Repository](https://github.com/justwynee/sprite-cutter)
